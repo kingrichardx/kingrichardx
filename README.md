@@ -47,7 +47,7 @@ My focus is writing **production-grade code** that ships, scales, and survives.
 - **[`sniper-trading-bot`](https://github.com/kingrichardx/sniper-trading-bot)**  
   On-chain trading bot architecture with fast reaction pipelines
 
-- **[`solana-twitter`](https://github.com/kingrichardx/solana-twitter)**  
+- **[`solana-x`](https://github.com/kingrichardx/solana-x)**  
   Fullstack decentralized microblogging prototype
 
 ---
