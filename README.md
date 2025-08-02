@@ -1,16 +1,60 @@
-## Hi there 👋
+<h1 align="center">kingrichardx</h1>
+<p align="center">
+  Builder. Engineer. System optimizer.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Rust-000000?style=flat&logo=rust&logoColor=white" />
+  <img src="https://img.shields.io/badge/Solana-4E44CE?style=flat&logo=solana&logoColor=white" />
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat&logo=react&logoColor=61DAFB" />
+</p>
+
+---
+
+### 🧠 About
+
+I build fast, efficient systems — mostly on the web and in Web3.  
+My focus is writing **production-grade code** that ships, scales, and survives.
+
+- 🛠️ **Solana smart contracts** and infrastructure tools
+- 📱 **React Native** and frontend systems that don’t suck
+- 🔐 Prefer CLI tools and test coverage over "move fast and break things"
+- ⚙️ TypeScript, Rust, React, Solana, and wherever performance matters
+
+---
+
+### 📈 Activity
+
+<!-- GitHub Stats -->
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kingrichardx&show_icons=true&theme=tokyonight&hide=contribs" width="400"/>
+  <img src="https://streak-stats.demolab.com?user=kingrichardx&theme=tokyonight" width="400"/>
+</p>
+
+---
+
+### 🔗 Notable Projects
+
+- **[`solana-merkle-rewards-distributor`](https://github.com/kingrichardx/solana-merkle-rewards-distributor)**  
+  Airdrop system using Merkle trees and SPL tokens
+
+- **[`sniper-trading-bot`](https://github.com/kingrichardx/sniper-trading-bot)**  
+  On-chain trading bot architecture with fast reaction pipelines
+
+- **[`solana-twitter`](https://github.com/kingrichardx/solana-twitter)**  
+  Fullstack decentralized microblogging prototype
+
+---
+
+### 🧪 Philosophy
+
+- If it's not tested, it's broken.
+- If it's not fast, it's not done.
+- If it's not maintainable, it's debt.
+
+---
 
 <!--
-**kingrichardx/kingrichardx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+**kingrichardx/kingrichardx** is a ✨ special ✨ repository because its `README.md` appears on your GitHub profile.
 -->
